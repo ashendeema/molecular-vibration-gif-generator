@@ -48,7 +48,7 @@ The resulting animations are suitable for:
 
 ### CO₂ Bending
 
-![CO₂ Vibration](examples/m_9_2349.94_vibration.gif)
+![CO₂ Vibration](examples/m_7_627.29_vibration.gif)
 
 ---
 
