@@ -46,9 +46,9 @@ The resulting animations are suitable for:
 
 ## Example
 
-### CO₂ Symmetric Stretch
+### CO₂ Bending
 
-![CO₂ Vibration](images/co2_vibration.gif)
+![CO₂ Vibration](examples/m_9_2349.94_vibration.gif)
 
 ---
 
